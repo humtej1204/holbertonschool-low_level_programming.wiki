@@ -1,4 +1,4 @@
-Low-level programming & Algorithm
+###Low-level programming & Algorithm
 * [0x00. C - Hello, World]()
 * [0x01. C - Variables, if, else, while]()
 * [0x02. C - Functions, nested loops]()
@@ -17,4 +17,4 @@ Low-level programming & Algorithm
 * [0x0C. C - More malloc, free]()
 * [0x0D. C - Preprocessor]()
 * [0x0E. C - Structures, typedef]()
-* [0x0F. C - Function pointers]()
+* [0x0F. C - Function pointers](https://github.com/humtej1204/holbertonschool-low_level_programming/wiki/0x0F.-C---Function-pointers)
