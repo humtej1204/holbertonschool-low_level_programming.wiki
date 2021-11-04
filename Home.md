@@ -11,7 +11,7 @@ En esta etapa vamos a conocer mas acerca del `Lenguage de Programacion C`.
 * [0x07. C - Even more pointers, arrays and strings](https://github.com/humtej1204/holbertonschool-low_level_programming/wiki/0x0F.-C---Even-more-pointers,-arrays-and-strings)
 * [0x08. C - Recursion](https://github.com/humtej1204/holbertonschool-low_level_programming/wiki/0x0F.-C---Recursion)
 * [0x09. C - Static libraries](https://github.com/humtej1204/holbertonschool-low_level_programming/wiki/0x0F.-C---Static-libraries)
-* [0x10. C - Variadic functions](https://github.com/humtej1204/holbertonschool-low_level_programming/wiki/0x0F.-C---Variadic-functions)
+* [0x10. C - Variadic functions](https://github.com/humtej1204/holbertonschool-low_level_programming/wiki/0x10.-C---Variadic-functions)
 * [0x11. C - printf](https://github.com/humtej1204/holbertonschool-low_level_programming/wiki/0x0F.-C---printf)
 ***
 * [0x0A. C - argc, argv](https://github.com/humtej1204/holbertonschool-low_level_programming/wiki/0x0F.-C---argc,-argv)
