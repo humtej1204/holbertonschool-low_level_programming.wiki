@@ -12,6 +12,7 @@
 * [0x09. C - Static libraries](https://github.com/humtej1204/holbertonschool-low_level_programming/wiki/0x0F.-C---Static-libraries)
 * [0x10. C - Variadic functions](https://github.com/humtej1204/holbertonschool-low_level_programming/wiki/0x10.-C---Variadic-functions)
 * [0x11. C - printf](https://github.com/humtej1204/holbertonschool-low_level_programming/wiki/0x0F.-C---printf)
+* [0x12. C - Singly linked lists](https://github.com/humtej1204/holbertonschool-low_level_programming/wiki/0x12.-C---Singly-linked-lists)
 ***
 * [0x0A. C - argc, argv](https://github.com/humtej1204/holbertonschool-low_level_programming/wiki/0x0F.-C---argc,-argv)
 * [0x0B. C - malloc, free](https://github.com/humtej1204/holbertonschool-low_level_programming/wiki/0x0F.-C---malloc,-free)
