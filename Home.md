@@ -19,9 +19,9 @@ En esta etapa vamos a conocer mas acerca del `Lenguage de Programacion C`.
 * [0x15. C - File I/O](https://github.com/humtej1204/holbertonschool-low_level_programming/wiki/0x15.-C---File-I-O)
 * [0x16. C - Simple Shell](https://github.com/humtej1204/holbertonschool-low_level_programming/wiki/0x16.-C---Simple-Shell) (falta agregar los task)
 ***
-* [0x0A. C - argc, argv](https://github.com/humtej1204/holbertonschool-low_level_programming/wiki/0x0F.-C---argc,-argv)
-* [0x0B. C - malloc, free](https://github.com/humtej1204/holbertonschool-low_level_programming/wiki/0x0F.-C---malloc,-free)
-* [0x0C. C - More malloc, free](https://github.com/humtej1204/holbertonschool-low_level_programming/wiki/0x0F.-C---More-malloc,-free)
-* [0x0D. C - Preprocessor](https://github.com/humtej1204/holbertonschool-low_level_programming/wiki/0x0F.-C---Preprocessor)
+* [0x0A. C - argc, argv](https://github.com/humtej1204/holbertonschool-low_level_programming/wiki/0x0F.-C---argc,-argv) (falta crear pagina)
+* [0x0B. C - malloc, free](https://github.com/humtej1204/holbertonschool-low_level_programming/wiki/0x0F.-C---malloc,-free) (falta crear pagina)
+* [0x0C. C - More malloc, free](https://github.com/humtej1204/holbertonschool-low_level_programming/wiki/0x0F.-C---More-malloc,-free) (falta crear pagina)
+* [0x0D. C - Preprocessor](https://github.com/humtej1204/holbertonschool-low_level_programming/wiki/0x0F.-C---Preprocessor) (falta crear pagina)
 * [0x0E. C - Structures, typedef](https://github.com/humtej1204/holbertonschool-low_level_programming/wiki/0x0F.-C---Structures,-typedef)
 * [0x0F. C - Function pointers](https://github.com/humtej1204/holbertonschool-low_level_programming/wiki/0x0F.-C---Function-pointers)
