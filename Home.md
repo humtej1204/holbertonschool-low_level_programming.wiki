@@ -12,7 +12,7 @@ En esta etapa vamos a conocer mas acerca del `Lenguage de Programacion C`.
 * [0x08. C - Recursion (falta crear pagina)](https://github.com/humtej1204/holbertonschool-low_level_programming/wiki/0x0F.-C---Recursion)
 * [0x09. C - Static libraries (falta crear pagina)](https://github.com/humtej1204/holbertonschool-low_level_programming/wiki/0x0F.-C---Static-libraries)
 * [0x10. C - Variadic functions](https://github.com/humtej1204/holbertonschool-low_level_programming/wiki/0x10.-C---Variadic-functions)
-* [0x11. C - printf](https://github.com/humtej1204/holbertonschool-low_level_programming/wiki/0x0F.-C---printf)
+* [0x11. C - printf (falta agregar los task)](https://github.com/humtej1204/holbertonschool-low_level_programming/wiki/0x0F.-C---printf)
 * [0x12. C - Singly linked lists](https://github.com/humtej1204/holbertonschool-low_level_programming/wiki/0x12.-C---Singly-linked-lists)
 * [0x13. C - More singly linked lists](https://github.com/humtej1204/holbertonschool-low_level_programming/wiki/0x13.-C---More-singly-linked-lists)
 * [0x14. C - Bit manipulation](https://github.com/humtej1204/holbertonschool-low_level_programming/wiki/0x14.-C---Bit-manipulation)
